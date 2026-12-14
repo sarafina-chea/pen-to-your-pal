@@ -1,1 +1,1031 @@
-/* Main stylesheet */
+/* General styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FAF6EB;
+    color: #29251F;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+h3 {
+    font-size: 26px;
+}
+
+a {
+    color: #A52D25;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Accessibility */
+
+.skip {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: #29251F;
+    color: white;
+    padding: 12px;
+    z-index: 10;
+}
+
+.skip:focus {
+    top: 10px;
+}
+
+a:focus, button:focus {
+    outline: 3px solid #29251F;
+    outline-offset: 4px;
+}
+
+
+/* Header and navigation */
+
+.announcement {
+    background-color: #A52D25;
+    color: #FAF6EB;
+    text-align: center;
+    padding: 8px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.header-content {
+    padding: 20px;
+    border-bottom: 1px solid #29251F;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #A52D25;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#menu-button {
+    display: block;
+    margin-top: 15px;
+    padding: 10px 16px;
+    background-color: #FAF6EB;
+    color: #29251F;
+    border: 1px solid #29251F;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+nav li {
+    margin: 12px 0;
+}
+
+nav a {
+    color: #29251F;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+    color: #A52D25;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.menu-closed {
+    display: none;
+}
+
+
+/* Shared text and buttons */
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    background-color: #A52D25;
+    color: #FAF6EB;
+    padding: 14px 24px;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid #A52D25;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #29251F;
+    border-color: #29251F;
+}
+
+
+/* Homepage hero */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 20px;
+    background-color: #F4D4DF;
+}
+
+.hero-text {
+    padding: 40px 25px;
+}
+
+.hero h1 {
+    color: #A52D25;
+    font-size: 64px;
+    margin: 20px 0;
+    letter-spacing: -3px;
+}
+
+.hero-text p {
+    max-width: 400px;
+}
+
+.hero-text .eyebrow {
+    color: #A52D25;
+}
+
+.hero-photo {
+    min-height: 300px;
+    background-color: #D7C5B2;
+}
+
+
+/* Introduction */
+
+.introduction {
+    text-align: center;
+    padding: 60px 25px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.introduction .eyebrow {
+    color: #A52D25;
+}
+
+.introduction h2 {
+    margin: 15px 0 25px;
+}
+
+
+/* Chapter guide */
+
+.guide {
+    margin: 20px;
+    border-top: 1px solid #29251F;
+    padding-top: 25px;
+    padding-bottom: 50px;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+}
+
+.guide-item {
+    border-bottom: 1px solid #29251F;
+    padding-bottom: 25px;
+}
+
+.guide-photo {
+    height: 250px;
+}
+
+.pink {
+    background-color: #F4D4DF;
+}
+
+.yellow {
+    background-color: #E9DA76;
+}
+
+.beige {
+    background-color: #D7C5B2;
+}
+
+.rose {
+    background-color: #EAC2B9;
+}
+
+.guide-item .eyebrow {
+    color: #A52D25;
+    margin-top: 20px;
+}
+
+.guide-item h3 {
+    margin: 10px 0;
+}
+
+.guide-item a {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* Closing section */
+
+.closing {
+    background-color: #F4D4DF;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.closing h2 {
+    color: #A52D25;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #A52D25;
+    color: #FAF6EB;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+.footer-logo {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 0;
+}
+
+footer a:focus {
+    outline-color: #FAF6EB;
+}
+
+
+/* Tablet view */
+
+@media screen and (min-width: 600px) {
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero-text {
+        padding: 45px 30px;
+    }
+
+    .guide-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .guide {
+        margin: 30px;
+    }
+
+    .hero-photo {
+        min-height: 400px;
+    }
+
+}
+
+
+/* Desktop view */
+
+@media screen and (min-width: 1000px) {
+
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 5%;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    #navigation {
+        display: block;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 25px;
+        margin: 0;
+    }
+
+    nav li {
+        margin: 0;
+    }
+
+    .hero {
+        margin: 30px 5%;
+    }
+
+    .hero-text {
+        padding: 80px 50px;
+    }
+
+    .hero h1 {
+        font-size: 100px;
+        letter-spacing: -5px;
+    }
+
+    .hero-photo {
+        min-height: 500px;
+    }
+
+    .introduction {
+        padding: 80px 25px;
+    }
+
+    h2 {
+        font-size: 48px;
+    }
+
+    .guide {
+        margin: 30px 5%;
+    }
+
+    .guide-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 25px;
+    }
+
+    .guide-photo {
+        height: 280px;
+    }
+
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .button {
+        transition: none;
+    }
+
+}
+
+
+/* Interior page banners */
+
+.page-banner {
+    text-align: center;
+    padding: 60px 20px;
+    margin: 20px;
+}
+
+.page-banner h1 {
+    font-size: 52px;
+    margin: 20px 0;
+    letter-spacing: -2px;
+}
+
+.page-banner p {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-banner.pink h1,
+.page-banner.pink .eyebrow {
+    color: #A52D25;
+}
+
+
+/* Shared interior page sections */
+
+.content-section {
+    margin: 20px;
+    padding: 35px 0 50px;
+    border-top: 1px solid #29251F;
+}
+
+.content-section .eyebrow {
+    color: #A52D25;
+}
+
+.editorial-section {
+    margin: 20px;
+    padding: 30px 0;
+}
+
+.editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.editorial-photo {
+    min-height: 300px;
+}
+
+.editorial-text {
+    padding: 15px 0;
+}
+
+.editorial-text .eyebrow {
+    color: #A52D25;
+}
+
+.editorial-text h2 {
+    margin: 15px 0 25px;
+}
+
+.small-note {
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+
+/* Finding a Penpal page */
+
+.platform-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.platform {
+    padding: 30px;
+}
+
+.platform h3 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.platform .eyebrow {
+    color: #29251F;
+}
+
+.platform a {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.platform ul {
+    padding-left: 20px;
+}
+
+
+/* First message example */
+
+.letter-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    background-color: #A52D25;
+    color: #FAF6EB;
+    padding: 40px 25px;
+}
+
+.letter-intro h2 {
+    margin: 15px 0 25px;
+}
+
+.sample-letter {
+    background-color: #FAF6EB;
+    color: #29251F;
+    padding: 30px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    border: 1px solid #29251F;
+}
+
+.sample-letter .eyebrow {
+    font-family: Arial, sans-serif;
+    color: #A52D25;
+}
+
+
+/* Materials page */
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.material-item {
+    padding-bottom: 25px;
+    border-bottom: 1px solid #29251F;
+}
+
+.material-photo {
+    height: 260px;
+}
+
+.material-item .eyebrow {
+    margin-top: 20px;
+}
+
+.material-item h3 {
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.material-item a {
+    font-weight: bold;
+}
+
+
+/* Optional materials */
+
+.extras-section {
+    background-color: #F4D4DF;
+    padding: 50px 25px;
+}
+
+.extras-section h2 {
+    color: #A52D25;
+}
+
+.extras-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.extras-grid article {
+    border-top: 1px solid #A52D25;
+    padding-top: 15px;
+}
+
+.extras-grid h3 {
+    margin: 10px 0;
+}
+
+
+/* Interior pages - tablet */
+
+@media screen and (min-width: 600px) {
+
+    .page-banner {
+        margin: 30px;
+        padding: 70px 30px;
+    }
+
+    .page-banner h1 {
+        font-size: 72px;
+    }
+
+    .content-section,
+    .editorial-section {
+        margin: 30px;
+    }
+
+    .platform-grid,
+    .materials-grid,
+    .extras-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .editorial-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .editorial-photo {
+        min-height: 400px;
+    }
+
+}
+
+
+/* Interior pages - desktop */
+
+@media screen and (min-width: 1000px) {
+
+    .page-banner {
+        margin: 30px 5%;
+        padding: 90px 40px;
+    }
+
+    .page-banner h1 {
+        font-size: 100px;
+        letter-spacing: -4px;
+    }
+
+    .content-section,
+    .editorial-section {
+        margin: 40px 5%;
+    }
+
+    .editorial-grid {
+        gap: 70px;
+    }
+
+    .editorial-text {
+        padding: 30px;
+    }
+
+    .editorial-photo {
+        min-height: 450px;
+    }
+
+    .platform-grid {
+        gap: 25px;
+    }
+
+    .platform {
+        padding: 45px;
+    }
+
+    .platform h3 {
+        font-size: 44px;
+    }
+
+    .letter-section {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        padding: 80px 10%;
+        gap: 70px;
+    }
+
+    .sample-letter {
+        padding: 45px;
+    }
+
+    .materials-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 25px;
+    }
+
+    .material-photo {
+        height: 300px;
+    }
+
+    .extras-section {
+        padding: 70px 5%;
+    }
+
+    .extras-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 40px;
+    }
+
+}
+
+
+/* Additional background color */
+
+.red {
+    background-color: #A52D25;
+    color: #FAF6EB;
+}
+
+
+/* Inspiration gallery */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+}
+
+.gallery-item {
+    margin: 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #29251F;
+}
+
+.gallery-photo {
+    height: 300px;
+}
+
+.gallery-item figcaption {
+    padding-top: 10px;
+}
+
+.gallery-item h3 {
+    margin: 10px 0;
+}
+
+.gallery-item .eyebrow {
+    color: #A52D25;
+}
+
+
+/* Letter prompt generator */
+
+.prompt-section {
+    background-color: #E9DA76;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.prompt-section h2 {
+    margin: 15px 0 25px;
+}
+
+.prompt-section > p {
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.prompt-paper {
+    background-color: #FAF6EB;
+    border: 1px solid #29251F;
+    max-width: 700px;
+    margin: 35px auto 0;
+    padding: 35px 25px;
+}
+
+.prompt-paper .eyebrow {
+    color: #A52D25;
+}
+
+#letter-prompt {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    line-height: 1.4;
+    margin: 30px 0;
+    min-height: 120px;
+}
+
+#prompt-button {
+    font-size: 16px;
+}
+
+
+/* Safety tips */
+
+.safety-section {
+    margin: 20px;
+    padding: 30px 0 50px;
+    border-top: 1px solid #29251F;
+}
+
+.safety-section .eyebrow {
+    color: #A52D25;
+}
+
+.safety-item {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 25px 0;
+    border-top: 1px solid #29251F;
+}
+
+.safety-number {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    color: #A52D25;
+    line-height: 1;
+    margin: 0;
+}
+
+.safety-item h3 {
+    margin: 0 0 20px;
+}
+
+.safety-item p {
+    max-width: 750px;
+}
+
+
+/* Before you send checklist */
+
+.checklist-section {
+    background-color: #E9DA76;
+    padding: 50px 25px;
+}
+
+.checklist-section h2 {
+    margin: 15px 0 25px;
+}
+
+.mail-checklist {
+    background-color: #FAF6EB;
+    padding: 20px;
+    border: 1px solid #29251F;
+    margin-top: 30px;
+}
+
+.mail-checklist label {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #D7C5B2;
+    cursor: pointer;
+}
+
+.mail-checklist label:last-child {
+    border-bottom: none;
+}
+
+.mail-checklist input {
+    width: 20px;
+    height: 20px;
+    margin: 3px 0 0;
+    flex-shrink: 0;
+    accent-color: #A52D25;
+}
+
+.mail-checklist input:focus {
+    outline: 3px solid #29251F;
+    outline-offset: 4px;
+}
+
+
+/* Inspiration and safety - tablet */
+
+@media screen and (min-width: 600px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .gallery-photo {
+        height: 280px;
+    }
+
+    .prompt-section {
+        padding: 70px 40px;
+    }
+
+    .prompt-paper {
+        padding: 50px;
+    }
+
+    #letter-prompt {
+        font-size: 36px;
+    }
+
+    .safety-section {
+        margin: 30px;
+    }
+
+    .safety-item {
+        grid-template-columns: 100px 1fr;
+        gap: 25px;
+    }
+
+    .checklist-section {
+        padding: 60px 40px;
+    }
+
+}
+
+
+/* Inspiration and safety - desktop */
+
+@media screen and (min-width: 1000px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 35px;
+    }
+
+    .gallery-photo {
+        height: 340px;
+    }
+
+    .prompt-section {
+        padding: 90px 5%;
+    }
+
+    #letter-prompt {
+        font-size: 42px;
+    }
+
+    .safety-section {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 40px 5%;
+    }
+
+    .safety-item {
+        grid-template-columns: 150px 1fr;
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .safety-number {
+        font-size: 90px;
+    }
+
+    .safety-item h3 {
+        font-size: 34px;
+    }
+
+    .checklist-section {
+        padding: 80px 15%;
+    }
+
+    .mail-checklist {
+        padding: 25px 40px;
+    }
+
+}
+
+
+/* Photograph styling */
+
+/* W3Schools references:
+https://www.w3schools.com/css/css3_object-fit.asp
+https://www.w3schools.com/css/css3_images.asp
+*/
+
+.hero-photo img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.guide-photo img,
+.material-photo img,
+.gallery-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.editorial-photo img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+/* Tablet photographs */
+
+@media screen and (min-width: 600px) {
+
+    .hero-photo img {
+        height: 100%;
+    }
+
+    .editorial-photo img {
+        height: 400px;
+    }
+
+}
+
+
+/* Desktop photographs */
+
+@media screen and (min-width: 1000px) {
+
+    .hero-photo img {
+        height: 100%;
+    }
+
+    .editorial-photo img {
+        height: 450px;
+    }
+
+}
